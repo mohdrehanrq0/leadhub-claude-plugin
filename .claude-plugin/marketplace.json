@@ -1,0 +1,24 @@
+{
+  "name": "leadhub",
+  "owner": {
+    "name": "Rehan — Lead Sniper",
+    "url": "https://leadhub.leadsnipper.com"
+  },
+  "metadata": {
+    "description": "LeadHub (a product of Lead Sniper) — draft, schedule, and manage LinkedIn posts and articles from Claude."
+  },
+  "plugins": [
+    {
+      "name": "leadhub",
+      "description": "LeadHub (a product of Lead Sniper) — draft, schedule, and manage LinkedIn posts and articles in your LeadHub workspace from Claude.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Rehan — Lead Sniper",
+        "url": "https://leadhub.leadsnipper.com"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://leadhub.leadsnipper.com"
+    }
+  ]
+}

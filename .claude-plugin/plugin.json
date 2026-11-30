@@ -1,9 +1,9 @@
 {
   "name": "leadhub",
   "version": "1.0.0",
-  "description": "Draft, schedule, and manage LinkedIn posts and articles in your LeadHub workspace from Claude.",
+  "description": "LeadHub (a product of Lead Sniper) — draft, schedule, and manage LinkedIn posts and articles in your LeadHub workspace from Claude.",
   "author": {
-    "name": "LeadSnipper",
+    "name": "Rehan — Lead Sniper",
     "url": "https://leadhub.leadsnipper.com"
   }
 }
