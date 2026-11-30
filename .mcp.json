@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "leadhub": {
+      "type": "http",
+      "url": "https://leadhub-api.leadsnipper.com/mcp"
+    }
+  }
+}
